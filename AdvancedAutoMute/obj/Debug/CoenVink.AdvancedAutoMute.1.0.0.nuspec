@@ -5,7 +5,7 @@
     <version>1.0.0</version>
     <authors>AdvancedAutoMute</authors>
     <description>A advanced automute system for Among Us</description>
-    <repository type="git" />
+    <repository type="git" commit="ff1b61967d912894a7ffdf13065d827c8d2db3c0" />
     <dependencies>
       <group targetFramework="net6.0">
         <dependency id="AllOfUs.MiraAPI" version="0.3.3" exclude="Build,Analyzers" />

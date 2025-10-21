@@ -13,6 +13,7 @@ using Reactor.Networking.Attributes;
 using HarmonyLib;
 using System.Linq;
 using System.Collections;
+using AdvancedAutoMute.Resources.Api;
 using UnityEngine;
 using AmongUs.GameOptions;
 using Reactor.Utilities;
@@ -25,6 +26,8 @@ using MiraAPI.Events.Vanilla.Meeting;
 using MiraAPI.Events.Vanilla.Meeting.Voting;
 using MiraAPI.Events.Vanilla.Player;
 using MiraAPI.Utilities;
+using Newtonsoft.Json;
+using Sentry.Internal;
 
 
 namespace AdvancedAutoMute.Resources;
@@ -102,38 +105,32 @@ public partial class PlayerManager
             if (pos == "start")
             {
                 inMeeting = true;
-                AdvancedAutoMutePlugin.Instance.LogMessage("ER START NU EEN MEETING");
-                foreach (Player player in this.players)
-                {
-                    player.updateInformation();
-                    if (player.Dead || player.Blackmailed)
-                    {
-                        AdvancedAutoMutePlugin.Instance.LogMessage($"MUTE - Speler {player.Name}");
-                    }
-                    else
-                    {
-                        AdvancedAutoMutePlugin.Instance.LogMessage($" NO MUTE - Speler {player.Name}");
-                    }
-                }
+                string json = generatePlayerJson();
+                AdvancedAutoMutePlugin.Instance.LogMessage(json);
             }
             else if (pos == "end")
             {
                 inMeeting = false;
-                AdvancedAutoMutePlugin.Instance.LogMessage("ER EINDIGD NU EEN MEETING");
-                foreach (Player player in this.players)
-                {
-                    player.updateInformation();
-                    if (player.Dead || player.Blackmailed)
-                    {
-                        AdvancedAutoMutePlugin.Instance.LogMessage($"NO MUTE - Speler {player.Name}");
-                    }
-                    else
-                    {
-                        AdvancedAutoMutePlugin.Instance.LogMessage($"MUTE - Speler {player.Name}");
-                    }
-                }
+                string json = generatePlayerJson();
+                AdvancedAutoMutePlugin.Instance.LogMessage(json);
             }
         }
+    }
+
+    public string generatePlayerJson()
+    {
+        var sb = new System.Text.StringBuilder();
+        sb.Append("{ \"players\": [");
+        for (int i = 0; i < players.Count; i++)
+        {
+            var p = players[i];
+            sb.Append($"{{\"Id\":{p.Id},\"Name\":\"{p.Name}\",\"Dead\":{p.Dead.ToString().ToLower()},\"Blackmailed\":{p.Blackmailed.ToString().ToLower()}}}");
+            if (i < players.Count - 1) sb.Append(",");
+        }
+        sb.Append("]}");
+
+        string json = sb.ToString();
+        return json;
     }
 
     public bool checkHost()

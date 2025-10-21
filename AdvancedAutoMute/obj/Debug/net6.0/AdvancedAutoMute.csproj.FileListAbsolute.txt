@@ -56,3 +56,4 @@ C:\Users\pctco\Desktop\AdvancedAutoMute - kopie\AdvancedAutoMute\AdvancedAutoMut
 C:\Users\pctco\Desktop\AdvancedAutoMute - kopie\AdvancedAutoMute\AdvancedAutoMute\obj\Debug\net6.0\AdvancedAutoMute.pdb
 C:\Users\pctco\Desktop\AdvancedAutoMute - kopie\AdvancedAutoMute\AdvancedAutoMute\obj\Debug\net6.0\ref\AdvancedAutoMute.dll
 C:\Users\pctco\Desktop\AdvancedAutoMute - kopie\AdvancedAutoMute\AdvancedAutoMute\bin\Debug\net6.0\TownOfUsMira.dll
+C:\Users\pctco\Desktop\AdvancedAutoMute - kopie\AdvancedAutoMute\AdvancedAutoMute\obj\Debug\net6.0\AdvancedAutoMute.sourcelink.json

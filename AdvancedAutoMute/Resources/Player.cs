@@ -1,4 +1,5 @@
-﻿using MiraAPI.Modifiers;
+﻿using System.Text.Json.Serialization;
+using MiraAPI.Modifiers;
 using TownOfUs.Modifiers.Impostor;
 using TownOfUs.Utilities;
 
@@ -6,6 +7,7 @@ namespace AdvancedAutoMute.Resources;
 
 using System.Linq;
 
+[System.Serializable]
 public class Player
 {
     public int Id { get; set; }
@@ -13,6 +15,7 @@ public class Player
     public bool Dead { get; set; }
     public bool Blackmailed { get; set; }
     
+    [JsonIgnore]
     public PlayerControl controller { get; set; }
     public Player(int id, string name, bool dead, bool blackmailed)
     {
