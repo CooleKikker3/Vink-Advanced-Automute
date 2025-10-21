@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <LangVersion>latest</LangVersion>
+        <Description>A advanced automute system for Among Us</Description>
+        <PackageId>CoenVink.AdvancedAutoMute</PackageId>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <TargetFramework>net6.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="Resources\**\*.*" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Reference Include="MiraAPI">
+        <HintPath>..\..\ModdingSys\BepInEx\plugins\MiraAPI.dll</HintPath>
+      </Reference>
+      <Reference Include="TownOfUsMira">
+        <HintPath>..\..\..\ModdingSys\BepInEx\plugins\TownOfUsMira.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+    <Import Project="../AmongUs.props" />
+
+    <Target Name="PostBuild" AfterTargets="Build">
+        <Copy
+                SourceFiles="$(TargetDir)$(TargetName).dll"
+                DestinationFolder="C:\Users\pctco\Desktop\ModdingSys\BepInEx\plugins\"
+                OverwriteReadOnlyFiles="true"
+        />
+    </Target>
+</Project>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>CoenVink.AdvancedAutoMute</id>
+    <version>1.0.0</version>
+    <authors>AdvancedAutoMute</authors>
+    <description>A advanced automute system for Among Us</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net6.0">
+        <dependency id="AllOfUs.MiraAPI" version="0.3.3" exclude="Build,Analyzers" />
+        <dependency id="BepInEx.Unity.IL2CPP" version="6.0.0-be.735" exclude="Build,Analyzers" />
+        <dependency id="Reactor" version="2.3.1" exclude="Build,Analyzers" />
+        <dependency id="Samboy063.Cpp2IL.Core" version="2022.1.0-pre-release.19" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\pctco\Desktop\AdvancedAutoMute - kopie\AdvancedAutoMute\bin\Debug\net6.0\AdvancedAutoMute.dll" target="lib\net6.0\AdvancedAutoMute.dll" />
+    <file src="C:\Users\pctco\Desktop\AdvancedAutoMute - kopie\AdvancedAutoMute\bin\Debug\net6.0\AdvancedAutoMute.xml" target="lib\net6.0\AdvancedAutoMute.xml" />
+  </files>
+</package>

@@ -1,0 +1,4 @@
+C:\Users\pctco\Desktop\AdvancedAutoMute\AdvancedAutoMute\obj\Debug\net8.0\AdvancedAutoMute.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pctco\Desktop\AdvancedAutoMute\AdvancedAutoMute\obj\Debug\net8.0\AdvancedAutoMute.AssemblyInfoInputs.cache
+C:\Users\pctco\Desktop\AdvancedAutoMute\AdvancedAutoMute\obj\Debug\net8.0\AdvancedAutoMute.AssemblyInfo.cs
+C:\Users\pctco\Desktop\AdvancedAutoMute\AdvancedAutoMute\obj\Debug\net8.0\AdvancedAutoMute.csproj.CoreCompileInputs.cache
